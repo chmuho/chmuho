@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="226" viewBox="0 0 1040 226" role="img" aria-label="Choi Muho — Backend and IoT">
+<defs>
+ <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#101b35"/><stop offset="1" stop-color="#122d61"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="#80b8ff" opacity=".24"/></pattern>
+ <clipPath id="clip"><rect width="1040" height="226" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1040" height="226" fill="url(#bg)"/><rect width="1040" height="226" fill="url(#grid)"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="51" y="110" fill="#fff" font-size="68" font-weight="700" letter-spacing="-2">CHOI MUHO<tspan fill="#70d7ff">.</tspan></text>
+<text x="56" y="164" font-size="25" font-weight="bold" fill="#aad9ff" letter-spacing="3">BACKEND &amp; IoT</text>
+</g>
+<g stroke="#5c8fff" stroke-width="3" fill="none" opacity="0.57"><polyline points="556 94 652 94 710 36 828 36"/><circle cx="556" cy="94" r="6" fill="#142c57"/><circle cx="828" cy="36" r="6" fill="#142c57"/></g>
+<g stroke="#69dcff" stroke-width="3" fill="none" opacity="1"><polyline points="559 144 697 144 735 106 828 106"/><circle cx="559" cy="144" r="6" fill="#142c57"/><circle cx="828" cy="106" r="6" fill="#142c57"/></g>
+<g stroke="#6190ff" stroke-width="3" fill="none" opacity="0.57"><polyline points="641 194 713 194 731 212 870 212 914 168 996 168"/><circle cx="641" cy="194" r="6" fill="#142c57"/><circle cx="996" cy="168" r="6" fill="#142c57"/></g>
+<g stroke="#53c6ff" stroke-width="3" fill="none" opacity="1"><polyline points="735 144 854 144 910 88 1034 88"/><circle cx="735" cy="144" r="6" fill="#142c57"/><circle cx="1034" cy="88" r="6" fill="#142c57"/></g>
+<g stroke="#5c8fff" stroke-width="3" fill="none" opacity="0.57"><polyline points="888 36 944 36 980 0"/><circle cx="888" cy="36" r="6" fill="#142c57"/><circle cx="980" cy="0" r="6" fill="#142c57"/></g>
+<g stroke="#69dcff" stroke-width="3" fill="none" opacity="0.57"><polyline points="971 142 1000 113 1060 113"/><circle cx="971" cy="142" r="6" fill="#142c57"/><circle cx="1060" cy="113" r="6" fill="#142c57"/></g>
+<g stroke="#6190ff" stroke-width="3" fill="none" opacity="0.57"><polyline points="608 120 678 120 734 64 790 64"/><circle cx="608" cy="120" r="6" fill="#142c57"/><circle cx="790" cy="64" r="6" fill="#142c57"/></g>
+<g transform="translate(855 144)"><circle r="27" fill="#1877ff" opacity=".25"/><circle r="14" fill="#b7f5ff"/><circle r="7" fill="#2183fb"/></g>
+</g></svg>
